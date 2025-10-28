@@ -1,0 +1,5 @@
+{
+  "name": "AI College Enquiry Chatbot",
+  "description": "An AI-powered chatbot to answer student enquiries about college admissions, courses, and facilities. It provides instant responses in a user-friendly chat interface with light and dark modes.",
+  "requestFramePermissions": []
+}
